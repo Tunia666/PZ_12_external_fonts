@@ -1,6 +1,45 @@
-body { margin: 0; font-family: Arial, sans-serif; background: #eceff1; }
-.promo { max-width: 680px; margin: 80px auto; padding: 48px; background: white; }
-.promo__eyebrow { text-transform: uppercase; letter-spacing: .12em; }
-.promo__title { font-size: 48px; line-height: 1.05; }
-.promo__text { font-size: 20px; line-height: 1.6; }
-.promo__button { display: inline-block; margin-top: 20px; color: inherit; }
+body {
+    margin: 0;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    background: #eceff1;
+    font-weight: 400; 
+}
+
+.promo {
+    max-width: 680px;
+    margin: 80px auto;
+    padding: 48px;
+    background: white;
+}
+
+.promo__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+}
+
+.promo__title {
+    font-size: 48px;
+    line-height: 1.1; 
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.promo__text {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #333;
+}
+
+.promo__button {
+    display: inline-block;
+    margin-top: 20px;
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid #000;
+}
